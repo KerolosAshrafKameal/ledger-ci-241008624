@@ -6,7 +6,6 @@
 target_dir="${1:-batches}"
 maintainer_id="241008624"
 high_value_limit=700
-CARD_NUMBER=4111-2222-3333-4444
 
 # Check that the target directory exists
 if [[ ! -d "$target_dir" ]]; then
